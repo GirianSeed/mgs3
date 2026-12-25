@@ -1,36 +1,53 @@
 # -*- mode: gitattributes; -*-
 * -text
 
-# C/C++
+### C/C++ ###
+# Source files
 *.c             diff=cpp
-*.h             diff=cpp
 *.cc            diff=cpp
-*.hh            diff=cpp
+*.cp            diff=cpp
 *.cxx           diff=cpp
-*.hxx           diff=cpp
 *.cpp           diff=cpp
-*.hpp           diff=cpp
 *.c++           diff=cpp
+*.C             diff=cpp
+*.i             diff=cpp
+*.ii            diff=cpp
+# Header files
+*.h             diff=cpp
+*.hh            diff=cpp
+*.hp            diff=cpp
+*.hxx           diff=cpp
+*.hpp           diff=cpp
 *.h++           diff=cpp
+*.H             diff=cpp
 *.inl           diff=cpp
+# Objective-C
+*.m             diff=objc
+*.mi            diff=objc
+# Objective-C++
+*.mm            diff=objc
+*.M             diff=objc
+*.mii           diff=objc
 
-# Makefile
+### Makefile ###
 *.mkf           linguist-language=Makefile
 Makefile.*      linguist-language=Makefile
 MakeDefs        linguist-language=Makefile
 MakeRules       linguist-language=Makefile
 PathDefs        linguist-language=Makefile
 
+### Assembly ###
 # assembler-with-cpp
 *.S             linguist-language=Assembly
 *.sx            linguist-language=Assembly
-
 # dvp-gas assembly
 *.dsm           linguist-language=Assembly
 *.vsm           linguist-language=Assembly
 *.vcl           linguist-language=Assembly
+*.vu0           linguist-language=Assembly
+*.vu1           linguist-language=Assembly
 
-# Shell Scripts
+### Shell ###
 *.sh            text eol=lf
 *.bash          text eol=lf
 *.fish          text eol=lf
@@ -39,27 +56,30 @@ PathDefs        linguist-language=Makefile
 *.ksh           text eol=lf
 *.zsh           text eol=lf
 
-# Batch, PowerShell
+### Batch ###
 *.bat           text eol=crlf
-*.cmd           text eol=crlf
+#*.cmd           text eol=crlf
+
+### PowerShell ###
 *.ps1           text eol=crlf
 *.psm1          text eol=crlf
 *.psd1          text eol=crlf
 
-# Perl
+### Perl ###
 *.pl            diff=perl
 *.pm            diff=perl
+*.cgi           diff=perl
 
-# Vim
+### Vim ###
 *.vim           text eol=lf
 .vimrc          text eol=lf
 .gvimrc         text eol=lf
 
-# Visual Studio Code
+### Visual Studio Code ###
 # Fix syntax highlighting on GitHub to allow comments
 .vscode/*.json  linguist-language=JSON-with-Comments
 
-# Visual Studio
+### Visual Studio ###
 *.sln           text eol=crlf
 *.csproj        text eol=crlf
 *.vbproj        text eol=crlf
@@ -78,7 +98,7 @@ PathDefs        linguist-language=Makefile
 *.filters       text eol=crlf
 *.vcxitems      text eol=crlf
 
-# Visual Studio 6.0
+### Visual Studio 6.0 ###
 *.dsp           text eol=crlf
 *.dsw           text eol=crlf
 mssccprj.scc    text eol=crlf
